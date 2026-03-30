@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Team One Consulting</title>
+
+<style>
+/* ===== Body & Font ===== */
+body {
+    margin: 0;
+    font-family: 'Tahoma', sans-serif;
+    direction: rtl;
+    background: #f5f7fa;
+}
+
+/* ===== Navbar ===== */
+nav {
+    background: #0b1f3a;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 50px;
+    align-items: center;
+}
+
+nav h2 img {
+    height: 40px;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* ===== Hero Section ===== */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1559526324-593bc073d938');
+    background-size: cover;
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin: 20px 0;
+}
+
+.btn {
+    background: #007BFF;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* ===== Sections ===== */
+section {
+    padding: 60px 20px;
+    text-align: center;
+    animation: fadeIn 1s ease-in;
+}
+
+.services {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* ===== Footer ===== */
+footer {
+    background: #0b1f3a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* ===== WhatsApp Button ===== */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    background: #25D366;
+    color: white;
+    font-size: 25px;
+    padding: 15px;
+    border-radius: 50%;
+    text-decoration: none;
+}
+
+/* ===== Animations ===== */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- ===== Navbar ===== -->
+<nav>
+    <!-- ضع هنا لو عندك لوجو -->
+    <h2><img src="logo.png" alt="Team One Logo"></h2>
+    <div>
+        <a href="#">الرئيسية</a>
+        <a href="#services">الخدمات</a>
+        <a href="#about">من نحن</a>
+        <a href="#contact">تواصل</a>
+    </div>
+</nav>
+
+<!-- ===== Hero Section ===== -->
+<div class="hero">
+    <h1>Team One Consulting</h1>
+    <p>نقود أعمالك نحو النجاح المالي والإداري</p>
+    <a href="#contact" class="btn">تواصل معنا</a>
+</div>
+
+<!-- ===== Services Section ===== -->
+<section id="services">
+    <h2>خدماتنا</h2>
+    <div class="services">
+        <div class="card">
+            <h3>استشارات مالية</h3>
+            <p>تحليل وتخطيط مالي احترافي</p>
+        </div>
+
+        <div class="card">
+            <h3>أنظمة محاسبية</h3>
+            <p>تصميم وتنفيذ أنظمة دقيقة</p>
+        </div>
+
+        <div class="card">
+            <h3>تحليل الأداء</h3>
+            <p>تقارير تساعدك تاخد قرارات صح</p>
+        </div>
+
+        <div class="card">
+            <h3>تطوير الأعمال</h3>
+            <p>نمو مستدام لشركتك</p>
+        </div>
+    </div>
+</section>
+
+<!-- ===== About Section ===== -->
+<section id="about">
+    <h2>من نحن</h2>
+    <p>
+        نحن شركة متخصصة في الاستشارات الإدارية والمالية، نساعد الشركات على تحسين الأداء وتحقيق أفضل النتائج.
+    </p>
+</section>
+
+<!-- ===== Contact Section ===== -->
+<section id="contact">
+    <h2>تواصل معنا</h2>
+    <p>📞 01121901000</p>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer>
+    <p>© 2026 Team One Consulting</p>
+</footer>
+
+<!-- ===== WhatsApp Button ===== -->
+<a href="https://wa.me/201121901000" target="_blank" class="whatsapp">💬</a>
+
+</body>
+</html>
